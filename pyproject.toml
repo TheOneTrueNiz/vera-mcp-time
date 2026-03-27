@@ -1,0 +1,10 @@
+[project]
+name = "vera-mcp-time"
+version = "0.1.0"
+description = "VERA MCP Time"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
